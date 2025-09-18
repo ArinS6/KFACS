@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   waves:
   - enemyPrefab: {fileID: 4489776366971609043, guid: 8034e2b3665fdd542bd078b09ec8bc75, type: 3}
-    count: 10000
+    count: 10
